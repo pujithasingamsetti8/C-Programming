@@ -6,7 +6,7 @@ int main()
 
     while(i <= 10)
     {
-        printf("%d ", i);
+        printf("%d/n", i);
         i++;
     }
 
